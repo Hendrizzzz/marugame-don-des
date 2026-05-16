@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Internal workspace/planning files
+AGENTS.md
+PLAN.md
+TASKS.md
+docs/CLAIMS_LEDGER.md
+docs/CURRENT_PAPER_AUDIT.md
+docs/PAPER_REVISION_NOTES.md
+docs/Project_Critical_Evaluation.md
+docs/RESEARCH_GAP.md
+
+# Paper drafts, rendered pages, extracted media, and presentation scratch
+paper/
+archive/
+
+# Generated run-specific copies/logs
+outputs/runs/

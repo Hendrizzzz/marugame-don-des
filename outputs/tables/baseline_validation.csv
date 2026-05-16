@@ -1,0 +1,6 @@
+metric,observed_value,simulated_baseline_mean,difference,pct_difference,note
+total_customers_or_arrivals,81.0,84.13333333333334,3.13333333333334,3.8683127572016542,Observed total includes 3 manually counted reneged customers.
+completed_or_served_customers,78.0,79.86666666666666,1.86666666666666,2.3931623931623847,Completed CSV rows compared with simulated served customers.
+reneged_customers,3.0,4.266666666666667,1.2666666666666666,42.22222222222222,Observed reneged customers were counted but not timed.
+reneging_rate_pct,3.7037037037037033,3.7603099390842734,0.05660623538057008,1.5283683552753924,"Customer patience is assumed, not directly measured."
+mean_total_time_in_system_seconds,377.32307692307694,380.5838651143908,3.26078819131385,0.8641899716031974,"CSV total time is used as validation target, not station service input."
